@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1060" viewBox="0 0 1080 1060">
+<title>Схема обработки заявки — кейс 2</title>
+<desc>Десять действий и двенадцать переходов из журнала. Белый фон, прямоугольные блоки и чёрные стрелки. Числа обозначают количество переходов.</desc>
+<rect width="1080" height="1060" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="16" fill="black">
+<text x="30" y="32" font-size="20">Кейс 2. Схема обработки заявки</text>
+<polyline data-source="A" data-target="B" data-count="1000" points="510,115 510,165" fill="none" stroke="black" stroke-width="1.3"/>
+<polygon data-arrow="true" points="510,165 506.5,156 513.5,156" fill="black"/>
+<polyline data-source="B" data-target="C" data-count="1129" points="510,215 510,310" fill="none" stroke="black" stroke-width="1.3"/>
+<polygon data-arrow="true" points="510,310 506.5,301 513.5,301" fill="black"/>
+<text x="522" y="270" font-size="15">accept</text>
+<polyline data-source="B" data-target="R" data-count="45" points="380,190 152,190 152,310" fill="none" stroke="black" stroke-width="1.3"/>
+<polygon data-arrow="true" points="152,310 148.5,301 155.5,301" fill="black"/>
+<text x="170" y="178" font-size="15">reject: 45</text>
+<polyline data-source="C" data-target="D" data-count="174" points="640,340 902,340 902,215" fill="none" stroke="black" stroke-width="1.3"/>
+<polygon data-arrow="true" points="902,215 905.5,224 898.5,224" fill="black"/>
+<text x="734" y="325" font-size="15">return: 174</text>
+<polyline data-source="D" data-target="B" data-count="174" points="780,190 640,190" fill="none" stroke="black" stroke-width="1.3"/>
+<polygon data-arrow="true" points="640,190 649,186.5 649,193.5" fill="black"/>
+<polyline data-source="C" data-target="R" data-count="18" points="380,340 275,340" fill="none" stroke="black" stroke-width="1.3"/>
+<polygon data-arrow="true" points="275,340 284,336.5 284,343.5" fill="black"/>
+<text x="286" y="326" font-size="15">reject: 18</text>
+<polyline data-source="C" data-target="X" data-count="26" points="380,355 325,355 325,470 275,470" fill="none" stroke="black" stroke-width="1.3"/>
+<polygon data-arrow="true" points="275,470 284,466.5 284,473.5" fill="black"/>
+<text x="161" y="424" font-size="15">cancel: 26</text>
+<polyline data-source="C" data-target="E" data-count="911" points="510,370 510,445" fill="none" stroke="black" stroke-width="1.3"/>
+<polygon data-arrow="true" points="510,445 506.5,436 513.5,436" fill="black"/>
+<text x="522" y="413" font-size="15">accept: 911</text>
+<polyline data-source="E" data-target="F" data-count="209" points="640,470 900,470 900,580" fill="none" stroke="black" stroke-width="1.3"/>
+<polygon data-arrow="true" points="900,580 896.5,571 903.5,571" fill="black"/>
+<text x="748" y="494" font-size="15">209</text>
+<polyline data-source="E" data-target="G" data-count="702" points="510,495 510,730" fill="none" stroke="black" stroke-width="1.3"/>
+<polygon data-arrow="true" points="510,730 506.5,721 513.5,721" fill="black"/>
+<text x="523" y="624" font-size="15">702</text>
+<polyline data-source="F" data-target="G" data-count="209" points="900,640 900,755 640,755" fill="none" stroke="black" stroke-width="1.3"/>
+<polygon data-arrow="true" points="640,755 649,751.5 649,758.5" fill="black"/>
+<polyline data-source="G" data-target="Z" data-count="911" points="510,780 510,840" fill="none" stroke="black" stroke-width="1.3"/>
+<polygon data-arrow="true" points="510,840 506.5,831 513.5,831" fill="black"/>
+<text x="523" y="817" font-size="15">911</text>
+<rect id="A" data-activity="Регистрация заявки" x="380" y="65" width="260" height="50" fill="white" stroke="black" stroke-width="1.3"/>
+<text x="510" y="95" text-anchor="middle">Регистрация заявки</text>
+<rect id="B" data-activity="Первичная проверка" x="380" y="165" width="260" height="50" fill="white" stroke="black" stroke-width="1.3"/>
+<text x="510" y="195" text-anchor="middle">Первичная проверка</text>
+<rect id="C" data-activity="Согласование руководителем" x="380" y="310" width="260" height="60" fill="white" stroke="black" stroke-width="1.3"/>
+<text x="510" y="345" text-anchor="middle">Согласование руководителем</text>
+<rect id="D" data-activity="Доработка заявки" x="780" y="165" width="245" height="50" fill="white" stroke="black" stroke-width="1.3"/>
+<text x="902.5" y="195" text-anchor="middle">Доработка заявки</text>
+<rect id="R" data-activity="Заявка отклонена" x="30" y="310" width="245" height="60" fill="white" stroke="black" stroke-width="1.3"/>
+<text x="152.5" y="345" text-anchor="middle">Заявка отклонена</text>
+<rect id="X" data-activity="Заявка отменена" x="30" y="445" width="245" height="50" fill="white" stroke="black" stroke-width="1.3"/>
+<text x="152.5" y="475" text-anchor="middle">Заявка отменена</text>
+<rect id="E" data-activity="Проверка бюджета" x="380" y="445" width="260" height="50" fill="white" stroke="black" stroke-width="1.3"/>
+<text x="510" y="475" text-anchor="middle">Проверка бюджета</text>
+<rect id="F" data-activity="Дополнительное согласование" x="765" y="580" width="270" height="60" fill="white" stroke="black" stroke-width="1.3"/>
+<text x="900" y="615" text-anchor="middle">Дополнительное согласование</text>
+<rect id="G" data-activity="Исполнение закупки" x="380" y="730" width="260" height="50" fill="white" stroke="black" stroke-width="1.3"/>
+<text x="510" y="760" text-anchor="middle">Исполнение закупки</text>
+<rect id="Z" data-activity="Заявка выполнена" x="380" y="840" width="260" height="50" fill="white" stroke="black" stroke-width="1.3"/>
+<text x="510" y="870" text-anchor="middle">Заявка выполнена</text>
+<text x="30" y="940" font-size="15">Прямоугольник — действие из журнала. Стрелка — переход к следующему действию.</text>
+<text x="30" y="967" font-size="15">accept — согласование; return — доработка; reject — отказ; cancel — отмена.</text>
+<text x="30" y="994" font-size="15">Числа у стрелок — количество переходов. Полные маршруты — в results/variants.csv.</text>
+<text x="30" y="1021" font-size="15">Точное условие дополнительного согласования по сумме не установлено.</text>
+</g>
+</svg>

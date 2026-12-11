@@ -1,0 +1,29 @@
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: '#ffffff'
+    primaryTextColor: '#000000'
+    primaryBorderColor: '#000000'
+    lineColor: '#000000'
+    edgeLabelBackground: '#ffffff'
+    fontFamily: 'Arial'
+---
+flowchart TD
+ A[Регистрация заявки] --> B[Первичная проверка]
+ B -->|accept| C[Согласование руководителем]
+ B -->|reject: 45| R[Заявка отклонена]
+ C -->|return: 174| D[Доработка заявки]
+ D --> B
+ C -->|reject: 18| R
+ C -->|cancel: 26| X[Заявка отменена]
+ C -->|accept: 911| E[Проверка бюджета]
+ E -->|209| F[Дополнительное согласование]
+ E -->|702| G[Исполнение закупки]
+ F --> G
+ G -->|911| Z[Заявка выполнена]
+ classDef default fill:#ffffff,stroke:#000000,color:#000000;
+%% Прямоугольник — действие из журнала; стрелка — наблюдаемый переход.
+%% accept — согласование; return — доработка; reject — отказ; cancel — отмена.
+%% Числа — количество переходов; полные маршруты — в results/variants.csv.
+%% Точное условие дополнительного согласования по сумме не установлено.

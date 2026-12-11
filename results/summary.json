@@ -1,0 +1,18 @@
+{
+  "events": 6508,
+  "processes": 1000,
+  "variants": 8,
+  "activities": 10,
+  "transitions": 12,
+  "extra_cases": 209,
+  "extra_amount_min": 150614.59,
+  "extra_amount_max": 398614.52,
+  "noextra_amount_min": 5192.48,
+  "noextra_amount_max": 149743.41,
+  "endings": {
+    "Заявка выполнена": 911,
+    "Заявка отклонена": 63,
+    "Заявка отменена": 26
+  },
+  "sha256": "9176e884c2dcf43e9edad276620d69df32d953c60c805e3aaf848eeb0709e004"
+}
